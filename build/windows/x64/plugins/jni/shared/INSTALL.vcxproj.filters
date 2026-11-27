@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="E:\New folder\ecommerce\build\windows\x64\CMakeFiles\faae7515c7676cc6801db6e6f6434d23\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{C549D61D-5D05-303D-9120-81063A23E747}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

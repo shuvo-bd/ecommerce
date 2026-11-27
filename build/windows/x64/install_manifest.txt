@@ -1,0 +1,15 @@
+E:/New folder/ecommerce/build/windows/x64/runner/Debug/data/icudtl.dat
+E:/New folder/ecommerce/build/windows/x64/runner/Debug/flutter_windows.dll
+E:/New folder/ecommerce/build/windows/x64/runner/Debug/data/flutter_assets/.env.example
+E:/New folder/ecommerce/build/windows/x64/runner/Debug/data/flutter_assets/AssetManifest.bin
+E:/New folder/ecommerce/build/windows/x64/runner/Debug/data/flutter_assets/assets/images/logo.svg
+E:/New folder/ecommerce/build/windows/x64/runner/Debug/data/flutter_assets/assets/images/logo_nav.svg
+E:/New folder/ecommerce/build/windows/x64/runner/Debug/data/flutter_assets/assets/images/shoe.png
+E:/New folder/ecommerce/build/windows/x64/runner/Debug/data/flutter_assets/FontManifest.json
+E:/New folder/ecommerce/build/windows/x64/runner/Debug/data/flutter_assets/fonts/MaterialIcons-Regular.otf
+E:/New folder/ecommerce/build/windows/x64/runner/Debug/data/flutter_assets/kernel_blob.bin
+E:/New folder/ecommerce/build/windows/x64/runner/Debug/data/flutter_assets/NativeAssetsManifest.json
+E:/New folder/ecommerce/build/windows/x64/runner/Debug/data/flutter_assets/NOTICES.Z
+E:/New folder/ecommerce/build/windows/x64/runner/Debug/data/flutter_assets/packages/cupertino_icons/assets/CupertinoIcons.ttf
+E:/New folder/ecommerce/build/windows/x64/runner/Debug/data/flutter_assets/shaders/ink_sparkle.frag
+E:/New folder/ecommerce/build/windows/x64/runner/Debug/data/flutter_assets/shaders/stretch_effect.frag
